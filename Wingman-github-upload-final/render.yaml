@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: wingman-prototype
+    runtime: python
+    plan: free
+    buildCommand: |
+      pip install -r backend/requirements.txt
+      cd frontend
+      npm install --legacy-peer-deps
+      EXPO_PUBLIC_BACKEND_URL= npx expo export --platform web --output-dir dist
+    startCommand: cd backend && uvicorn server:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: DB_NAME
+        value: wingman
+      - key: PYTHON_VERSION
+        value: 3.12.4

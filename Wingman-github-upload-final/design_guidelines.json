@@ -1,0 +1,242 @@
+{
+  "project_name": "Wingman AI",
+  "platform": "React Native Expo",
+  "theme": "Light Theme",
+  "archetype": "Archetype 3: Pastel & Soft (Organic & Earthy influence)",
+  "currency": "INR ₹",
+  "design_philosophy": "Mobile-first, frictionless, highly social, and low cognitive load. Utilizing a pastel & soft palette mixed with organic travel elements to appeal to Gen Z / young millennials. Heavy reliance on 8pt grid, 44pt+ touch targets, and tactile surfaces.",
+  "colors": {
+    "background": {
+      "default": "#F9F9F7",
+      "surface": "#FFFFFF",
+      "sheet": "#F3F4F6"
+    },
+    "primary": {
+      "main": "#FF6F61",
+      "light": "#FFE5E2",
+      "dark": "#E25A4E"
+    },
+    "secondary": {
+      "sage": "#81B29A",
+      "peach": "#F4A261",
+      "sand": "#E9C46A"
+    },
+    "text": {
+      "primary": "#1E293B",
+      "secondary": "#64748B",
+      "tertiary": "#94A3B8",
+      "inverse": "#FFFFFF"
+    },
+    "status": {
+      "success": "#34D399",
+      "warning": "#FBBF24",
+      "error": "#FB7185",
+      "info": "#38BDF8"
+    },
+    "border": "#E2E8F0"
+  },
+  "typography": {
+    "font_families": {
+      "heading": "Outfit, system-ui",
+      "body": "Inter, system-ui"
+    },
+    "scales": {
+      "h1": {
+        "fontSize": 40,
+        "lineHeight": 48,
+        "fontWeight": "800",
+        "letterSpacing": -1
+      },
+      "h2": {
+        "fontSize": 32,
+        "lineHeight": 40,
+        "fontWeight": "700",
+        "letterSpacing": -0.5
+      },
+      "h3": {
+        "fontSize": 24,
+        "lineHeight": 32,
+        "fontWeight": "600",
+        "letterSpacing": -0.5
+      },
+      "h4": {
+        "fontSize": 20,
+        "lineHeight": 28,
+        "fontWeight": "600",
+        "letterSpacing": 0
+      },
+      "bodyLarge": {
+        "fontSize": 18,
+        "lineHeight": 28,
+        "fontWeight": "400",
+        "letterSpacing": 0
+      },
+      "body": {
+        "fontSize": 16,
+        "lineHeight": 24,
+        "fontWeight": "400",
+        "letterSpacing": 0
+      },
+      "bodySmall": {
+        "fontSize": 14,
+        "lineHeight": 20,
+        "fontWeight": "400",
+        "letterSpacing": 0
+      },
+      "caption": {
+        "fontSize": 12,
+        "lineHeight": 16,
+        "fontWeight": "600",
+        "letterSpacing": 0.5,
+        "textTransform": "uppercase"
+      }
+    }
+  },
+  "spacing": {
+    "grid": 8,
+    "system": {
+      "xs": 4,
+      "sm": 8,
+      "md": 16,
+      "lg": 24,
+      "xl": 32,
+      "2xl": 48,
+      "3xl": 64
+    },
+    "touch_target_min": 44,
+    "screen_padding": 24
+  },
+  "components": {
+    "cards": {
+      "style": "Rounded corners (16px), pure white surface (#FFFFFF), subtle ambient shadow (shadow-opacity: 0.05, shadow-radius: 12). 1px solid border (#E2E8F0) to ground the card.",
+      "padding": 16
+    },
+    "chips": {
+      "style": "Fully rounded (999px). Normal state: #F9F9F7 background with #1E293B text. Selected state: #FF6F61 background with #FFFFFF text.",
+      "minHeight": 44,
+      "paddingHorizontal": 20
+    },
+    "buttons": {
+      "primary": {
+        "backgroundColor": "#FF6F61",
+        "borderRadius": 12,
+        "minHeight": 56,
+        "justifyContent": "center",
+        "alignItems": "center",
+        "shadow": "0px 4px 14px rgba(255, 111, 97, 0.3)"
+      },
+      "secondary": {
+        "backgroundColor": "#F3F4F6",
+        "borderRadius": 12,
+        "minHeight": 56,
+        "justifyContent": "center",
+        "alignItems": "center"
+      }
+    },
+    "day_pills": {
+      "style": "Horizontal scrollable list. Pill shape. Active: #1E293B bg, #FFFFFF text. Inactive: transparent bg, #64748B text, no border."
+    },
+    "place_cards": {
+      "style": "Vertical stacked card. Image top (60% height), content bottom (40%). Absolute positioned badges on top-left of image.",
+      "badge": "Small pill, #34D399 bg, #FFFFFF text, font-weight 700. Example: 'Local Intelligence: 85% Popular'"
+    },
+    "voting_buttons": {
+      "style": "Row of circular icon buttons. Thumbs up (Feather icon, active: #81B29A), Thumbs down (active: #FB7185). Display voter avatars slightly overlapping next to it."
+    },
+    "quick_action_chips": {
+      "style": "Used in AI Chat. Horizontal scroll. Border: 1px #E2E8F0, text: #FF6F61, bg: transparent. Very lightweight."
+    },
+    "icons": {
+      "library": "@expo/vector-icons (Ionicons & Feather)",
+      "size_default": 24,
+      "rules": "NO emojis. Use stroke icons (Feather) for general UI, solid icons (Ionicons) for active bottom tabs."
+    }
+  },
+  "screens": {
+    "onboarding": {
+      "layout": "Full-screen background color (#F9F9F7), top progress bar. Large H1 text asking one question per screen.",
+      "elements": ["Large selectable option cards (e.g., Solo, Group)", "Floating Action Button (FAB) anchored bottom right for 'Next'"]
+    },
+    "home_dashboard": {
+      "layout": "Vertical scroll. Generous top padding. H2 greeting.",
+      "elements": [
+        "Upcoming Trips: Horizontal scroll of large cards (80vw width). Destination image, dates, and 'Progress: 75%' linear bar.",
+        "Quick 'Create New Trip' primary button at bottom."
+      ]
+    },
+    "trip_creation": {
+      "layout": "Modal sheet or stack screen.",
+      "elements": [
+        "Destination search input (large, icon prefix)",
+        "Date picker (horizontal timeline or standard native picker)",
+        "Auto-generate Itinerary primary button"
+      ]
+    },
+    "itinerary_plan": {
+      "layout": "Sticky header with destination name and day-pills below it. FlatList for places.",
+      "elements": [
+        "Place Cards with drag-handle icon (Feather: menu) on the right",
+        "Badges: 'People actually go here', time estimates",
+        "Floating '+' button to add custom places"
+      ]
+    },
+    "in_trip_today": {
+      "layout": "Timeline view. Vertical dashed line on the left side.",
+      "elements": [
+        "Current location/task highlighted with pulse animation",
+        "'2-hour free time? Try this' - Highlighted suggestion card in Peach (#F4A261) or Light Coral (#FFE5E2) with a quick 'Add to Plan' button"
+      ]
+    },
+    "group_planning": {
+      "layout": "List of user-suggested places. WhatsApp-like social feel.",
+      "elements": [
+        "Voting UI on each place card",
+        "Live poll cards",
+        "Total group cost estimation widget (₹)"
+      ]
+    },
+    "chat_assistant": {
+      "layout": "Standard chat interface. Messages list above, input anchored to keyboard below.",
+      "elements": [
+        "Quick Action chips scrolling horizontally right above the input (e.g., 'Find cheap eats')",
+        "Task-based AI action buttons embedded in chat bubbles"
+      ]
+    },
+    "place_detail": {
+      "layout": "Parallax scroll header image. Bottom sheet overlapping for content.",
+      "elements": [
+        "Cost and Logistics summary (Cab vs Public vs Walk with ₹ costs)",
+        "Audio story floating FAB (Feather: headphones)",
+        "Offline toggle switch"
+      ]
+    }
+  },
+  "media": {
+    "images": [
+      {
+        "category": "hero_destination_mountain",
+        "url": "https://images.unsplash.com/photo-1772171754163-d80b50cc3cec?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwyfHxmcmllbmRzJTIwdHJhdmVsbGluZyUyMG1vdW50YWluJTIwbGFuZHNjYXBlfGVufDB8fHx8MTc3ODY3OTg4OHww&ixlib=rb-4.1.0&q=85",
+        "description": "Friends traveling in a mountain landscape, good for trip cards"
+      },
+      {
+        "category": "hero_destination_beach",
+        "url": "https://images.unsplash.com/photo-1682502922918-fed575428e3c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njd8MHwxfHNlYXJjaHwxfHxhZXN0aGV0aWMlMjB0cm9waWNhbCUyMGJlYWNoJTIwc3Vuc2V0fGVufDB8fHx8MTc3ODY3OTg4OHww&ixlib=rb-4.1.0&q=85",
+        "description": "Aesthetic tropical beach sunset for relaxing destinations"
+      },
+      {
+        "category": "hero_destination_city_tokyo",
+        "url": "https://images.unsplash.com/photo-1645343182679-bf59289a9c89?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODh8MHwxfHNlYXJjaHwxfHx0b2t5byUyMG5pZ2h0JTIwc3RyZWV0fGVufDB8fHx8MTc3ODY3OTg5OHww&ixlib=rb-4.1.0&q=85",
+        "description": "Tokyo night street for urban/nightlife trips"
+      },
+      {
+        "category": "hero_destination_city_paris",
+        "url": "https://images.unsplash.com/photo-1640431335139-e764119c4ddd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwxfHxwYXJpcyUyMGNhZmUlMjBhZXN0aGV0aWN8ZW58MHx8fHwxNzc4Njc5ODk4fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Paris cafe aesthetic for European/cultural trips"
+      }
+    ]
+  },
+  "testing": {
+    "data_testid_rules": "All interactive and key informational elements MUST include a data-testid attribute (e.g., data-testid='create-trip-button'). Format: kebab-case, role-based."
+  },
+  "instructions_to_main_agent": "Use file-based routing with expo-router. Set up a bottom tab navigator for Home, Group Planning, and AI Chat. Implement custom fonts (Outfit, Inter) via expo-font. Prioritize the 8pt grid system. Do not use standard Web CSS approaches; use React Native StyleSheet or styled-components equivalent that is standard for Expo. Emphasize large touch targets (min 44px). Use Feather and Ionicons exclusively from @expo/vector-icons."
+}
